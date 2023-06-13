@@ -1,4 +1,4 @@
-These tags are built-in to the Origins mod
+These are tags that come with the Origins mod - generally, these are the most used tags.
 
 ### `blocks`
 - `natural_stone`: Stone and stone variants
