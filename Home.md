@@ -1,6 +1,6 @@
 Welcome to the Origins++ Mod Compatibility Datapack wiki!
 
-Here are brief descriptions of what each tag is used for:
+Here are brief descriptions of what each tag is used for: (tags in bold are the most used)
 
 ### `blocks`
 - `burrow_blocks`: Blocks Sand Walkers can phase into (sand + variants)
@@ -27,7 +27,7 @@ Here are brief descriptions of what each tag is used for:
 - `golden_armor`: List of golden armor pieces [used by Blazian]
 - `golden_tools`: List of golden tools [used by Blazian]
 - `hoes`: List of hoes [used by Lepus]
-- `raw_fish`: List of raw fish [used by Dolphin, Demi God and Vishaichian]
+- **`raw_fish`: List of raw fish [multiple origins]**
 - `raw_meat`: List of raw meats [used by Demin God and Vishaichian]
 - `seeds`: List of seeds [used by Bird]
 - `sweets`: List of sweet foods [used by Candyperson]
