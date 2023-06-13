@@ -15,8 +15,8 @@ Here are brief descriptions of what each tag is used for:
 
 ### `entity_types`
 - `big_game`: Entities that have a chance to drop emeralds when killed by Calamitous Rogues (pillagers, bosses, etc.)
-- `grab`: Entities that cannot be grabbed and thrown by Giants
 - `entities`: List of all entities [used by Wandering Spirit]
+- `grab`: Entities that cannot be grabbed and thrown by Giants
 - `projectiles`: Entities that are slowed down by Corrupted Withers using warp.
 
 ### `items`
