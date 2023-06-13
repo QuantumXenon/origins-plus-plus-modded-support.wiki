@@ -1,6 +1,6 @@
 These are tags made and used by Origins++ - the tags in bold are the most used.
 
-### `blocks`
+### `tags/blocks`
 - `burrow_blocks`: Blocks Sand Walkers can phase into (sand + variants)
 - `end_haste`: Blocks Devine Architects can break faster (end blocks)
 - `other_light_sources`: Blocks that give Moths speed when nearby (light sources that don't match other categories)
@@ -11,13 +11,13 @@ These are tags made and used by Origins++ - the tags in bold are the most used.
 - **`unbreakable`: Blocks that cannot be broken by any origin [multiple origins]**
 - `water_blocks`: Blocks that grow in water (kelp, sea grass, etc.) [used by Kelperet]
 
-### `entity_types`
+### `tags/entity_types`
 - `big_game`: Entities that have a chance to drop emeralds when killed by Calamitous Rogues (pillagers, bosses, etc.)
 - `entities`: List of all entities [used by Wandering Spirit]
 - `grab`: Entities that cannot be grabbed and thrown by Giants
 - `projectiles`: Entities that are slowed down by Corrupted Withers using warp.
 
-### `items`
+### `tags/items`
 - `armor`: List of armour pieces [used by Thornling]
 - **`axes`: List of axes [multiple origins]**
 - `boots`: List of boots [used by Broodmother]
