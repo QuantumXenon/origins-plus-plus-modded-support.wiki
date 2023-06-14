@@ -3,3 +3,8 @@ Welcome to the Origins++ Mod Compatibility Datapack wiki!
 Use the sidebar to view descriptions of each of the tags to get an idea of what sort of content should be added to each one. 
 
 This datapack also includes the default Origins tags to keep everything in one place.
+
+***
+
+[![CurseForge](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/available/curseforge_46h.png)](https://www.curseforge.com/minecraft/mc-addons/origins-plus-plus-mod-support)
+[![Modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/available/modrinth_46h.png)](https://modrinth.com/datapack/origins-plus-plus-mod-support)
