@@ -24,7 +24,6 @@ These are tags made and used by Origins++ - the tags in bold are the most used.
 - `edible_plants`: List of plants Rams can eat
 - `golden_armor`: List of golden armor pieces [used by Blazian]
 - `golden_tools`: List of golden tools [used by Blazian]
-- `hoes`: List of hoes [used by Lepus]
 - **`raw_fish`: List of raw fish [multiple origins]**
 - `raw_meat`: List of raw meats [used by Demin God and Vishaichian]
 - `seeds`: List of seeds [used by Bird]
