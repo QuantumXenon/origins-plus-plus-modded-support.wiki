@@ -1,1 +1,1 @@
-_There are currently no partly compatible mods_
+Food Tags
