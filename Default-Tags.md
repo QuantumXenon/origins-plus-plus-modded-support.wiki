@@ -8,4 +8,4 @@ These are tags that come with the Origins mod - generally, these are the most us
 - `ignore_diet`: List of foods any origin can eat, regardless of diet (useful for quest items, golden apples, etc.)
 - `meat`: All meat foods (can be eaten by carnivores, cannot be eaten by vegetarians)
 - `ranged_weapons`: List of ranged weapons
-- `shields`: List of shields that cannot be used by unwieldy origins
+- `shields`: List of shields (cannot be used by unwieldy origins)
