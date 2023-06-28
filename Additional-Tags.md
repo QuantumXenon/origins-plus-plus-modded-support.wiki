@@ -1,20 +1,22 @@
 These are tags made and used by Origins++ - the tags in bold are the most used.
 
 ### `tags/blocks`
-- `burrow_blocks`: Blocks Sand Walkers can phase into (sand + variants)
-- `end_haste`: Blocks Devine Architects can break faster (end blocks)
+
+- `end_blocks`: Blocks Devine Architects can break faster
 - `other_light_sources`: Blocks that give Moths speed when nearby (light sources that don't match other categories)
-- `power_sources`: Blocks that charge Technomancer's tech mana (redstone blocks)
-- `regeneration_blocks`: Blocks that give Wanderers regeneration when nearby (light sources)
-- `saturation_blocks`: Blocks that give Wanderers saturation when nearby (light sources)
-- `sea_lights`: Blocks that give Moths water breathing (underwater light sources)
+- `redstone_blocks`: Blocks that charge Technomancer's tech mana
+- `regeneration_blocks`: Light sources that give Wanderers regeneration when nearby
+- `sand_blocks`: Blocks Sand Walkers can phase into
+- `saturation_blocks`: Light sources that give Wanderers saturation when nearby
+- `sea_light_sources`: Light sources that give Moths water breathing
 - **`unbreakable`: Blocks that cannot be broken by any origin [multiple origins]**
-- `water_blocks`: Blocks that grow in water (kelp, sea grass, etc.) [used by Kelperet]
+- `water_plants`: Blocks that grow in water (kelp, sea grass, etc.) [used by Kelperet]
 
 ### `tags/entity_types`
 - `big_game`: Entities that have a chance to drop emeralds when killed by Calamitous Rogues (pillagers, bosses, etc.)
+- `bosses`: Entities that deal more damage to Demi-Gods and Devine Architects.
+- `cannot_grab`: Entities that cannot be grabbed and thrown by Giants
 - `entities`: List of all entities [used by Wandering Spirit]
-- `grab`: Entities that cannot be grabbed and thrown by Giants
 - `projectiles`: Entities that are slowed down by Corrupted Withers using warp.
 
 ### `tags/items`
@@ -27,5 +29,5 @@ These are tags made and used by Origins++ - the tags in bold are the most used.
 - **`raw_fish`: List of raw fish [multiple origins]**
 - `raw_meat`: List of raw meats [used by Demin God and Vishaichian]
 - `seeds`: List of seeds [used by Bird]
-- `sweets`: List of sweet foods [used by Candyperson]
+- `sweet_foods`: List of sweet foods [used by Candyperson]
 - **`swords`: List of swords [multiple origins]**
