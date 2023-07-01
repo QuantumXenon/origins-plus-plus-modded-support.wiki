@@ -1,4 +1,4 @@
-Welcome to the Origins++ Mod Compatibility Datapack wiki!
+Welcome to the Origins++ Mod Compatibility Datapack wiki! The wiki is currently relevant to: `Origins++ v2.0.1`
 
 Use the sidebar to view descriptions of each of the tags to get an idea of what sort of content should be added to each one. 
 
